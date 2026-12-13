@@ -1,4 +1,4 @@
-# Brownian_motion
+# Brownian_motion Plan:
 ## Quant Foundations
 A small learning project for building intuition about probability distributions and Brownian motion through simulation. It is *not* a pricing model, a trading strategy or a forecasting tool.
 
